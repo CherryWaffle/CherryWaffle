@@ -12,8 +12,6 @@
   <a href="https://github.com/CherryWaffle"><img loading="lazy" alt="Views" src="https://komarev.com/ghpvc/?username=CherryWaffle&style=flat"></a>
 </p>
 
-
-
 <p align="center">
   <a href="https://github.com/CherryWaffle"><img align="center" width="100%" loading="lazy" src="/metrics.svg" alt="GitHub Metrics" /></a>
 </p>
